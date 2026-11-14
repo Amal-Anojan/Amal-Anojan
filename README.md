@@ -9,8 +9,8 @@
 <img align="right" alt="Coding GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
 
 - 🎓 Currently studying **Data Science**
-- 🌱 Learning: **Python, Java, Data Analysis, Cloud Tech**
-- 💬 Ask me about: **Coding, Data Science basics, Open Source**
+- 🌱 Learning: **Python, Java, SQL, Data Analysis, Cloud Tech**
+- 💬 Ask me about: **Coding, Data Science, Open Source**
 - ⚡ Fun fact: I debug with **coffee ☕** and **music 🎶**
 
 ---
